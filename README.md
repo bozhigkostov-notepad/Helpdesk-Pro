@@ -38,4 +38,7 @@ The application is built as a single-page interface that manages the entire tick
 
 The app is built using **React** and **Tailwind CSS**, utilizing a centralized state management pattern that simulates a live backend environment. It uses **TypeScript** for rigorous type safety across ticket properties and user roles. 
 
+## 🔗 Test the App
+https://ai.studio/apps/drive/1dPjxfvwbAQjnC29n6yLOAknCBIPlZg8I?fullscreenApplet=true
+
 *Note: This application is a front-end demonstration of a ticketing workflow and currently utilizes high-fidelity mock data to simulate a production environment.*
