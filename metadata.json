@@ -1,0 +1,8 @@
+{
+  "name": "Helpdesk Pro",
+  "description": "A sophisticated, high-performance Zendesk-style ticketing system featuring role-based views, real-time activity feeds, advanced filtering, and a sleek modern UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helpdesk Pro | Modern Ticketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#03363D',
+                light: '#044C56',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+            color: #171717;
+            overflow: hidden;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        
+        .dark body {
+            background-color: #0F172A;
+            color: #F8FAFC;
+        }
+
+        /* Zendesk-like scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 10px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9CA3AF;
+        }
+        
+        .ticket-row-active {
+            background-color: #EEF2FF !important;
+            border-left: 4px solid #4F46E5 !important;
+        }
+        .dark .ticket-row-active {
+            background-color: #1E293B !important;
+            border-left: 4px solid #6366F1 !important;
+        }
+
+        .dark .bg-white { background-color: #1E293B !important; }
+        .dark .border-gray-100 { border-color: #334155 !important; }
+        .dark .border-gray-200 { border-color: #334155 !important; }
+        .dark .text-gray-900 { color: #F8FAFC !important; }
+        .dark .text-gray-800 { color: #E2E8F0 !important; }
+        .dark .text-gray-700 { color: #CBD5E1 !important; }
+        .dark .text-gray-600 { color: #94A3B8 !important; }
+        .dark .bg-gray-50 { background-color: #0F172A !important; }
+        .dark .bg-gray-100 { background-color: #1E293B !important; }
+        .dark .hover\:bg-gray-50:hover { background-color: #334155 !important; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
