@@ -2,6 +2,8 @@
 
 Helpdesk Pro is a modern, high-performance customer support ticketing system designed with a focus on efficiency, clarity, and power-user workflows. It draws inspiration from industry leaders like Zendesk while maintaining a unique, clean, and highly responsive interface.
 
+<img width="1184" height="646" alt="image" src="https://github.com/user-attachments/assets/0553d16d-a6ac-4c56-9da3-b3ea78a936cd" />
+
 ## 🚀 Overview
 
 The application is built as a single-page interface that manages the entire ticket lifecycle—from intake to resolution. It features a robust layout divided into navigation, listing, and detailed interaction spaces, optimized for both light and dark environments.
